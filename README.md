@@ -1,28 +1,24 @@
-# 👋 Hi, I'm Abdul Wahab
+## Hi, I’m Abdul Wahab
 
-I'm an **AI Product Manager** passionate about building products where **AI is the product** — intelligent systems that automate workflows, augment decisions, and scale human capability.
-
----
-
-### 🧠 Focus Areas
-- AI Product Strategy & Agentic Workflows  
-- LLM-Powered Automation (LangChain, OpenAI API, n8n)  
-- SaaS Platform Design (FastAPI, Django, React, PostgreSQL)  
-- Data-Driven Roadmapping & Product Analytics (Mixpanel, GA4)
+AI Product Manager who ships prototypes end-to-end: agent workflows, RAG baselines, and eval-first AI features.
 
 ---
 
-### 🧩 How I Work
-I operate at the intersection of **product intuition and AI engineering**, turning business problems into scalable, intelligent systems.  
-I focus on usability, reliability, and measurable ROI — not just models.
+## What I Build
+- **Agentic workflows**: tool-using agents for real ops (routing, automation, decision support)
+- **LLM automation**: production n8n/LangChain/OpenAI integrations with guardrails & reliability
+- **SaaS delivery**: FastAPI/Django + React + PostgreSQL (auth, billing, integrations)
+- **Measurement**: event schemas, funnels, experiments (Mixpanel/GA4) to prove impact
 
 ---
 
-### 🌍 Connect With Me
-🔗 **LinkedIn:** [linkedin.com/in/abdulwahab-ai-pm](www.linkedin.com/in/a-wahab)  
-📂 **GitHub Portfolio:** [github.com/abdulwahab97](https://github.com/abdulwahab97)  
-🧠 Currently exploring multi-agent frameworks (CrewAI, AutoGen) and AI evaluation systems.
+## How I Work
+- **Outcome first** → thin prototype → validate → scale.
+- AI quality is engineered: **latency, cost, safety, failure modes** are part of the spec.
+- Ship with **eval + telemetry** (golden sets, regression checks, scorecards) so iteration is measurable.
 
 ---
 
-> “Building intelligent products isn’t about replacing humans — it’s about amplifying them.”
+## Connect
+- LinkedIn: https://linkedin.com/in/abdulwahab-ai-pm
+- GitHub: https://github.com/abdulwahab97
