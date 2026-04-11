@@ -20,5 +20,5 @@ AI Product Manager who ships prototypes end-to-end: agent workflows, RAG baselin
 ---
 
 ## Connect
-- LinkedIn: https://linkedin.com/in/abdulwahab-ai-pm
+- LinkedIn: https://www.linkedin.com/in/a-wahab/
 - GitHub: https://github.com/abdulwahab97
